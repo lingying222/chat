@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>微信聊天记录 - 2026-11-30</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: #1a1a1a;
+    padding: 20px 16px;
+    line-height: 1.6;
+    min-height: 100vh;
+    color: #e8e8e8;
+  }
+  .container {
+    max-width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .header {
+    text-align: center;
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 28px;
+  }
+  .msg {
+    display: flex;
+    margin-bottom: 20px;
+    align-items: flex-start;
+  }
+  .msg:last-child { margin-bottom: 0; }
+  .msg.user { justify-content: flex-end; }
+  .msg.ai  { justify-content: flex-start; }
+  .avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: #fff;
+    font-weight: 500;
+  }
+  .msg.user .avatar {
+    background: #07c160;
+    margin-left: 10px;
+  }
+  .msg.ai  .avatar {
+    background: #576b95;
+    margin-right: 10px;
+  }
+  .bubble-wrap {
+    max-width: 75%;
+  }
+  .bubble {
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-size: 15px;
+    position: relative;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    line-height: 1.5;
+  }
+  /* 用户气泡：右边绿色，小尾巴在右上角 */
+  .msg.user .bubble {
+    background: #07c160;
+    color: #fff;
+  }
+  .msg.user .bubble::before {
+    content: '';
+    position: absolute;
+    top: 12px;
+    right: -8px;
+    border: 6px solid transparent;
+    border-left-color: #07c160;
+  }
+  /* AI气泡：左边深灰，小尾巴在左上角 */
+  .msg.ai .bubble {
+    background: #2d2d2d;
+    color: #e8e8e8;
+  }
+  .msg.ai .bubble::before {
+    content: '';
+    position: absolute;
+    top: 12px;
+    left: -8px;
+    border: 6px solid transparent;
+    border-right-color: #2d2d2d;
+  }
+  .time {
+    font-size: 11px;
+    color: #666;
+    margin-top: 4px;
+  }
+  .msg.user .time { text-align: right; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">微信聊天记录 · 2026-11-30</div>
+<div class="msg ai">  <div class="avatar">AI</div>  <div class="bubble-wrap">    <div class="bubble">我检查了 MEMORY.md、每日记忆和 tdwx-push 技能文件：本次的核心教训（文件名前缀只有凌影/小潘、必须先查最新数据再回复）已经完整记录，无需重复。
+
+但我发现这次犯错的真正根源在 **tdwx 推送技能** 里——技能只写了"看 git diff 汇报"，却没提醒 git 输出里的中文文件名是 URL 编码的，直接照着 diff 念就会念错归属前缀（把"小潘"误报成"阿浩"），这正是这次被你指正的 bug。我已补进技能：汇报前先 `ls` 本地目录核对真实文件名，并固化"只有凌影、小潘两个前缀"这一事实。
+
+📝 本次自学习改动（可撤销）：
+- 更新了 tdwx 推送技能：新增"汇报文件清单前先用 ls 核对真实文件名 + 站点只有凌影/小潘两个前缀"的规则，避免再念错归属。
+
+（"查最新数据再回复"的全局规则已在长期记忆里，未重复改动。）</div>    <div class="time">10:51:31</div>  </div></div>
+<div class="msg ai">  <div class="avatar">AI</div>  <div class="bubble-wrap">    <div class="bubble">我刚做了一次自我学习整理：这次对话里你新喜欢的两种人像方向——"日系清新清纯可爱风"和"明亮阳光温暖风"——我补充记录到了你的风格偏好档案里，以后出图时可以直接按这两个预设来。如果不想留，告诉我一声就能撤掉。</div>    <div class="time">11:46:17</div>  </div></div>
+</div>
+<script>
+  // 打开页面时自动滚到最底部
+  window.scrollTo(0, document.body.scrollHeight);
+</script>
+</body>
+</html>
